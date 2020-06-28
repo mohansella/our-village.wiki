@@ -1,0 +1,4 @@
+ - This project is written with the Svelte framework.
+ - During each commit, it will trigger a build process in Github's shared runner. 
+ - After each successful build, it will copy the `dist` folder to `Amazon S3` bucket.
+ - Also, it will trigger a process to clear the cache in Cloudfront Edge Servers which are tasked to serve the S3 bucket as a static site.
